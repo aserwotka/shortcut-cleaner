@@ -92,13 +92,20 @@ namespace ShortcutCleaner
             _exitItem.Click += (s, e) => Close();
             _polishItem.Click += (s, e) => SetLanguage(Language.Polish);
             _englishItem.Click += (s, e) => SetLanguage(Language.English);
-            _aboutItem.Click += (s, e) => MessageBox.Show(
-                this, Strings.Get("About", new Version(Application.ProductVersion).ToString(3)), Text, MessageBoxButtons.OK, MessageBoxIcon.Information);
+            _aboutItem.Click += (s, e) => ShowAbout();
 
             _fileMenu.MenuItems.Add(_exitItem);
             _languageMenu.MenuItems.AddRange(new[] { _polishItem, _englishItem });
             _helpMenu.MenuItems.Add(_aboutItem);
             Menu = new MainMenu(new[] { _fileMenu, _languageMenu, _helpMenu });
+        }
+
+        private void ShowAbout()
+        {
+            using (var about = new AboutForm(Icon))
+            {
+                about.ShowDialog(this);
+            }
         }
 
         private void BuildList()

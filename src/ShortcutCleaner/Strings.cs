@@ -27,6 +27,8 @@ namespace ShortcutCleaner
                 "Shortcut Cleaner {0}\n\nZnajduje i usuwa skróty, które prowadzą donikąd.",
                 "Shortcut Cleaner {0}\n\nFinds and removes shortcuts that lead nowhere."
             },
+            ["AboutTitle"] = new[] { "O programie", "About" },
+            ["AboutLink"] = new[] { "Strona projektu na GitHubie", "Project page on GitHub" },
             ["Folder"] = new[] { "&Folder:", "&Folder:" },
             ["Browse"] = new[] { "P&rzeglądaj...", "&Browse..." },
             ["BrowseHint"] = new[] { "Wybierz folder do przeskanowania:", "Choose a folder to scan:" },
